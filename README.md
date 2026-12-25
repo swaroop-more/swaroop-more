@@ -21,7 +21,7 @@ Goals
 
 Connect With Me
 
-- GitHub: https://github.com/aditya-more
+- GitHub: https://github.com/swaroop-more
 
 ---
 
